@@ -1,0 +1,63 @@
+{
+  "common": {
+    "ok": "ठीक है",
+    "cancel": "रद्द करें",
+    "save": "सहेजें",
+    "loading": "लोड हो रहा है...",
+    "error": "कुछ गलत हुआ",
+    "retry": "पुनः प्रयास करें",
+    "next": "आगे",
+    "back": "वापस",
+    "submit": "जमा करें",
+    "done": "हो गया"
+  },
+  "auth": {
+    "welcome_title": "TripSafe में आपका स्वागत है",
+    "welcome_subtitle": "आपका यात्रा सुरक्षा साथी",
+    "get_started": "शुरू करें",
+    "phone_label": "फ़ोन नंबर",
+    "phone_placeholder": "+91 XXXXX XXXXX",
+    "send_otp": "OTP भेजें",
+    "otp_label": "OTP दर्ज करें",
+    "otp_placeholder": "6-अंकीय कोड",
+    "verify_otp": "सत्यापित करें",
+    "resend_otp": "OTP पुनः भेजें",
+    "otp_sent": "OTP {{phone}} पर भेजा गया",
+    "login_success": "वापस आपका स्वागत है!"
+  },
+  "tabs": {
+    "home": "होम",
+    "trips": "यात्राएं",
+    "safety": "सुरक्षा",
+    "explore": "खोजें",
+    "profile": "प्रोफ़ाइल"
+  },
+  "trips": {
+    "my_trips": "मेरी यात्राएं",
+    "create_trip": "यात्रा बनाएं",
+    "no_trips": "अभी कोई यात्रा नहीं। पहला साहसिक कार्य शुरू करें!",
+    "active_trip": "सक्रिय यात्रा",
+    "trip_details": "यात्रा विवरण",
+    "members": "सदस्य",
+    "live_map": "लाइव मैप",
+    "announcements": "घोषणाएं",
+    "expenses": "खर्च",
+    "plan": "योजना",
+    "safety": "सुरक्षा"
+  },
+  "safety": {
+    "sos": "आपातकाल",
+    "sos_hold_instruction": "SOS के लिए दबाए रखें",
+    "sos_active": "SOS सक्रिय",
+    "report_missing": "लापता की रिपोर्ट",
+    "incident_report": "घटना रिपोर्ट",
+    "find_mode": "खोज मोड"
+  },
+  "profile": {
+    "my_profile": "मेरी प्रोफ़ाइल",
+    "emergency_card": "आपातकालीन कार्ड",
+    "trusted_contacts": "विश्वसनीय संपर्क",
+    "privacy_settings": "गोपनीयता सेटिंग्स",
+    "qr_code": "मेरा QR कोड"
+  }
+}

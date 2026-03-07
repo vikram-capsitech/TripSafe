@@ -1,0 +1,3 @@
+/Users/vikramrajpurohit/TripSafe/node_modules/react-native-reanimated/apple/reanimated/apple/native/NativeMethods.mm:42:3: error: unknown type name 'RCTScrollView'; did you mean 'UIScrollView'?
+/Users/vikramrajpurohit/TripSafe/node_modules/react-native-reanimated/apple/reanimated/apple/native/NativeMethods.mm:42:32: error: unknown type name 'RCTScrollView'; did you mean 'UIScrollView'?
+/Users/vikramrajpurohit/TripSafe/node_modules/react-native-reanimated/apple/reanimated/apple/native/NativeMethods.mm:43:15: error: no visible @interface for 'UIScrollView' declares the selector 'scrollToOffset:animated:'

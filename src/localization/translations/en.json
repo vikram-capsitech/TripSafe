@@ -1,0 +1,63 @@
+{
+  "common": {
+    "ok": "OK",
+    "cancel": "Cancel",
+    "save": "Save",
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "retry": "Retry",
+    "next": "Next",
+    "back": "Back",
+    "submit": "Submit",
+    "done": "Done"
+  },
+  "auth": {
+    "welcome_title": "Welcome to TripSafe",
+    "welcome_subtitle": "Your travel safety companion",
+    "get_started": "Get Started",
+    "phone_label": "Phone Number",
+    "phone_placeholder": "+91 XXXXX XXXXX",
+    "send_otp": "Send OTP",
+    "otp_label": "Enter OTP",
+    "otp_placeholder": "6-digit code",
+    "verify_otp": "Verify",
+    "resend_otp": "Resend OTP",
+    "otp_sent": "OTP sent to {{phone}}",
+    "login_success": "Welcome back!"
+  },
+  "tabs": {
+    "home": "Home",
+    "trips": "Trips",
+    "safety": "Safety",
+    "explore": "Explore",
+    "profile": "Profile"
+  },
+  "trips": {
+    "my_trips": "My Trips",
+    "create_trip": "Create Trip",
+    "no_trips": "No trips yet. Start your first adventure!",
+    "active_trip": "Active Trip",
+    "trip_details": "Trip Details",
+    "members": "Members",
+    "live_map": "Live Map",
+    "announcements": "Announcements",
+    "expenses": "Expenses",
+    "plan": "Plan",
+    "safety": "Safety"
+  },
+  "safety": {
+    "sos": "SOS",
+    "sos_hold_instruction": "Hold to trigger SOS",
+    "sos_active": "SOS Active",
+    "report_missing": "Report Missing",
+    "incident_report": "Incident Report",
+    "find_mode": "Find Mode"
+  },
+  "profile": {
+    "my_profile": "My Profile",
+    "emergency_card": "Emergency Card",
+    "trusted_contacts": "Trusted Contacts",
+    "privacy_settings": "Privacy Settings",
+    "qr_code": "My QR Code"
+  }
+}
